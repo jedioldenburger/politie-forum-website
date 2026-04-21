@@ -14,5 +14,5 @@ firebase-admin==6.2.0
 google-cloud-firestore==2.13.1
 
 # Utilities
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 lxml==4.9.3
